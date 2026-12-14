@@ -4,6 +4,16 @@
 
 A Windows port scanner for testing **servers you own**. It finds open ports, identifies the software behind them, estimates the operating system, checks for common vulnerabilities and misconfigurations, and explains how to fix each problem.
 
+## Screenshots
+
+![Findings with severity, CVE, why it matters and how to fix](screenshots/sps-findings.png)
+*Every finding explains why it matters and exactly how to fix it.*
+
+![Open ports with detected services and versions](screenshots/sps-ports.png)
+*Open ports with the software and version behind each one.*
+
+<sub>Screenshots show a scan of a fictional server (app01.example.lan) in the 14-day trial.</sub>
+
 ## Download
 
 Get the latest version from **[Releases](../../releases)**:
