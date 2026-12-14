@@ -27,9 +27,15 @@ Check a download in PowerShell: `Get-FileHash .\ServerPortScanner.exe -Algorithm
 - Firewall and IDS/rate-limiting detection
 - Reports: HTML, JSON, XML, CSV, SIEM JSON Lines, CEF and syslog
 
-## Licensing
+## Buy a license
 
-A full **14-day trial** starts on first use. After that, scanning needs a license key, issued to one named customer. To buy a key, contact the author through the profile of this GitHub account.
+Every download includes a full **14-day free trial**, with no sign-up. After the trial, scanning needs a license key.
+
+1. **Order:** online checkout is being set up. Until it's live, [open a "License request" issue](../../issues/new?title=License%20request) saying who the license is for (a company or organization name is fine) and how many computers it will run on. **Don't post payment details or private information there:** you'll be sent a secure payment link.
+2. **Receive your key:** after payment, your license key is emailed to you, normally within one business day.
+3. **Activate:** in the app choose **Help ▸ Enter license key** (or click **Buy a license** / the license text at the bottom of the window), paste the key (or load the `.lic` file) and click **Activate**.
+
+Each key is issued to one named customer and is used under the terms of [LICENSE.txt](LICENSE.txt).
 
 ## ⚠️ Important warnings
 
