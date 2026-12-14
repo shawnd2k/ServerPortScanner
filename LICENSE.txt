@@ -1,0 +1,50 @@
+Server Port Scanner & Security Auditor
+Copyright (c) 2026 Shawn DuRee. All rights reserved.
+
+PROPRIETARY SOFTWARE LICENSE
+
+This software, including its source code, executable files, documentation,
+user interface design and reports (the "Software"), is the intellectual
+property of Shawn DuRee (the "Owner") and is protected by copyright law.
+
+1. Use. The Owner grants you a non-exclusive, non-transferable license to
+   install and use the Software only for testing computer systems that you
+   own or are explicitly authorized in writing to test.
+
+2. Restrictions. Without the Owner's prior written permission you may not:
+   (a) copy, modify, translate or create derivative works of the Software;
+   (b) sell, rent, lease, sublicense, publish or otherwise distribute it;
+   (c) reverse engineer, decompile or disassemble it, except where this
+       restriction is prohibited by applicable law;
+   (d) remove or alter any copyright, author or ownership notice.
+
+3. Ownership. The Software is licensed, not sold. The Owner retains all
+   right, title and interest in it, including all intellectual property
+   rights.
+
+4. Lawful use. You are solely responsible for complying with all laws that
+   apply to network scanning. Scanning systems without authorization may be
+   illegal.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+6. Termination. This license ends automatically if you breach it. On
+   termination you must delete all copies of the Software.
+
+7. License keys. Each license key is issued to one named customer and may not
+   be shared, published or transferred without the Owner's written permission.
+
+THIRD-PARTY COMPONENTS
+The Software's executable contains the following open-source components,
+which remain subject to their own licenses (full texts in
+THIRD-PARTY-NOTICES.txt):
+  - Python runtime and standard library (Python Software Foundation License v2)
+  - cryptography (Apache License 2.0 / BSD 3-Clause)
+  - cffi (MIT-0) and pycparser (BSD 3-Clause)
+
+The following are NOT included in the Software. If you choose to install
+them separately, their own licenses apply:
+  - scapy (GNU General Public License v2), https://scapy.net
+  - Npcap (Npcap License), https://npcap.com
